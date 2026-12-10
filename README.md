@@ -1,3 +1,5 @@
+<p align="center"><img src="https://raw.githubusercontent.com/biswal-prem-5677/Offshoring/main/assets/banner.svg" alt="Sovereign Industrial AI Workbench" width="100%"/></p>
+
 # Sovereign Industrial AI Workbench — SIH26117
 
 Design and specification baseline for a **sovereign, on-premise agentic AI workbench** that turns confidential industrial data into evidence-backed decisions and governed actions without that data leaving the organisation's network perimeter.
